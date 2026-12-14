@@ -186,7 +186,8 @@ const end = () => { intro.stop(); cover.classList.add('off'); };
 const play = () => { cover.classList.remove('off'); intro.play(() => setTimeout(end, 250)); };
 cover.onclick = end;
 $('#again').onclick = () => { $('#celular').scrollIntoView({ block: 'center' }); play(); };
-if (calm) cover.classList.add('off'); else play();
+if (calm) cover.classList.add('off');
+else { const seen = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.disconnect(); play(); } }, { threshold: .4 }); seen.observe(scr); }
 
 /* Theme and accent, the same eight colours as the app */
 const COLORS = [['Verde', '#3DDC7A', '#157A3F'], ['Brasa', '#FF8A3D', '#A63600'], ['Rosa', '#FF7A93', '#B3123F'], ['Violeta', '#B9A2FF', '#6340C9'], ['Índigo', '#9DB0FF', '#3949B8'], ['Céu', '#5CC8FF', '#006494'], ['Turquesa', '#3FD9C6', '#006B60'], ['Dourado', '#F2C14E', '#7A5600']];
@@ -202,10 +203,6 @@ look.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (
 paint();
 
 /* Rest of the page */
-$$('.seg2 button').forEach(b => b.onclick = () => {
-  $$('.seg2 button').forEach(o => o.setAttribute('aria-pressed', o === b));
-  $('#mapa').src = `img/${b.dataset.s}.webp`; $('#mapa').alt = b.dataset.alt;
-});
 let set = 2, left = 74, visible = false;
 const note = $('#nt'), noteDraw = () => { note.textContent = clock(left); $('#np').style.width = Math.min(100, left / 90 * 100) + '%'; };
 $('#nlog').onclick = () => { set++; left = 90; $('#nx').textContent = set <= 4 ? `Próxima: série ${set} de 4 · 92,5 kg × 8` : 'Exercício concluído'; $('#nlog').disabled = set > 4; noteDraw(); };
@@ -215,6 +212,15 @@ setInterval(() => { if (visible && left > 0) { left--; noteDraw(); } }, 1000);
 const gal = $('.gal'), go = d => gal.scrollBy({ left: d * (gal.firstElementChild.offsetWidth + 22) * 2, behavior: calm ? 'auto' : 'smooth' });
 $('#gp').onclick = () => go(-1); $('#gn').onclick = () => go(1);
 gal.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); go(e.key === 'ArrowLeft' ? -1 : 1); } });
+/* Gallery: screens turn towards the centre as they pass. */
+const figs = [...gal.children], coverflow = () => {
+  const mid = gal.clientWidth / 2;
+  for (const f of figs) {
+    const d = Math.max(-1, Math.min(1, (f.offsetLeft - gal.scrollLeft + f.offsetWidth / 2 - mid) / Math.max(mid, 480)));
+    f.firstElementChild.style.transform = `perspective(1100px) rotateY(${d * -38}deg) translateZ(${-Math.abs(d) * 90}px)`;
+  }
+};
+if (!calm) { gal.addEventListener('scroll', coverflow, { passive: true }); new ResizeObserver(coverflow).observe(gal); }
 const rise = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); rise.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-$$('.rise').forEach(e => rise.observe(e));
+$$('.rise,.turn').forEach(e => rise.observe(e));
 }
