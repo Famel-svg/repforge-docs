@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidade do RepForge</title><meta name="description" content="Política de Privacidade do RepForge"><meta name="theme-color" content="#0C1311">
+<link rel="icon" href="../img/repforge-icone.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css">
+<meta property="og:title" content="Política de Privacidade do RepForge"><meta property="og:description" content="Política de Privacidade do RepForge"><meta property="og:type" content="website"><meta property="og:image" content="https://famel-svg.github.io/repforge-docs/img/capa.png"></head><body>
+<header><a href="../"><img src="../img/repforge-simbolo.svg" width="40" height="40" alt="RepForge, página inicial"></a><b>RepForge</b><nav><a href="#en">English</a></nav></header>
+<main class="doc"><h1>Política de Privacidade do RepForge</h1>
+<p><strong>Última atualização:</strong> 13 de dezembro de 2026</p>
+<h2>1. Quem somos (controlador)</h2>
+<p>O RepForge (pacote <code>com.repforge.app</code>) é um aplicativo Android de registro de treinos de musculação, desenvolvido por Rafael Tanimoto, desenvolvedor independente no Brasil. Rafael Tanimoto é o <strong>controlador</strong> dos dados pessoais, nos termos da Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018). Contato e canal do encarregado (art. 41): <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>.</p>
+<h2>2. Resumo em linguagem simples</h2>
+<ul>
+<li>O desenvolvedor <strong>não recebe</strong> seus dados de treino, notas nem peso corporal. O app não tem servidor nem proxy próprio e não envia esses dados a ninguém.</li>
+<li>Não há conta nem login.</li>
+<li>Não há anúncios, análise de uso, relatório de falhas nem SDKs de terceiros que coletem dados.</li>
+<li>Seus dados ficam no armazenamento privado do aparelho. <strong>Porém</strong>, se o backup automático do Android estiver ativado, o Google pode copiar o banco de dados do app (incluindo peso corporal e notas) para o backup da sua conta Google e restaurá-lo em outro aparelho. Isso é controlado por você e pelo Google, e pode ser desativado nas configurações do Android (ver seção 6).</li>
+<li>Se você ativar o backup automático para uma pasta escolhida por você (seção 7), o app grava um arquivo com seus dados nessa pasta. O app não envia esse arquivo a ninguém; se a pasta for sincronizada por um serviço de nuvem de terceiros, esse serviço trata o arquivo conforme as políticas dele.</li>
+<li>A única comunicação de rede do app é com o <strong>Google Play</strong>, para a compra opcional do <strong>RepForge Pro</strong> e para o pedido ocasional de avaliação (seção 5).</li>
+<li>Você pode apagar tudo em Configurações &gt; Sobre &gt; "Apagar todos os dados" ou desinstalando o app.</li>
+</ul>
+<h2>3. Quais dados o app trata</h2>
+<p>O RepForge guarda as informações que você mesmo digita: fichas de treino, exercícios (inclusive personalizados), séries, repetições, cargas em kg, RPE, notas, <strong>peso corporal</strong> (se você registrar), histórico, recordes e preferências (idioma, tema). Esses dados são usados apenas para o app funcionar e mostrar seu progresso.</p>
+<p><strong>Dado sensível.</strong> O peso corporal pode ser considerado dado pessoal sensível, por ser dado referente à saúde (LGPD, art. 5º, II). Ele é armazenado somente no seu aparelho, sob seu controle, e o desenvolvedor não o recebe. O tratamento ocorre no seu aparelho, por iniciativa sua, para a finalidade de registrar seu próprio progresso, com seu consentimento ao inseri-lo (art. 11, I). Você pode não registrá-lo, apagá-lo ou revogar o consentimento a qualquer momento.</p>
+<h2>4. Compra do RepForge Pro (Google Play)</h2>
+<p>O desbloqueio vitalício "RepForge Pro" (<code>repforge_pro_lifetime</code>) é uma compra única processada inteiramente pelo <strong>Google Play Billing</strong>, sob os termos e a política de privacidade do Google. O desenvolvedor <strong>não recebe dados de pagamento</strong> (cartão, endereço etc.), apenas informações agregadas de vendas pelo Play Console. O app consulta o Google Play para verificar se a compra existe e guarda no aparelho apenas um indicador "Pro ativo", para funcionar sem internet.</p>
+<p><strong>Base legal:</strong> execução de contrato (LGPD, art. 7º, V), pois o tratamento é necessário para entregar o que você comprou. O operador desses dados é o Google.</p>
+<h2>5. Notificações, widget e pedido de avaliação</h2>
+<p>O app exibe uma notificação durante o timer de descanso e oferece um widget de tela inicial. Ambos mostram dados que já estão no aparelho e não enviam nada para fora dele.</p>
+<p>Ocasionalmente, o app pode pedir que você avalie o RepForge na Google Play, pela API de avaliação no app (In-App Review) do Google Play. Quem exibe e registra a avaliação é o Google Play; o RepForge não recebe sua nota, seu texto nem qualquer dado seu com esse pedido. Você não é obrigado a avaliar, e o app não oferece nada em troca.</p>
+<h2>6. Backup automático do Android e transferência de aparelho</h2>
+<p>O Android tem um recurso próprio de backup (backup da conta Google e transferência de aparelho para aparelho). O RepForge permite esse backup, então o banco de dados do app, incluindo peso corporal e notas, <strong>pode ser copiado para a sua conta Google</strong> e restaurado ao configurar outro aparelho. O Google opera esse processo, sob a sua conta e as regras dele, e protege os backups com criptografia nos aparelhos compatíveis. O desenvolvedor não recebe nem acessa essa cópia.</p>
+<p>Você controla isso: desative ou gerencie o backup em Configurações do Android &gt; Google &gt; Backup (o caminho varia conforme o fabricante). Para apagar backups já feitos, use a sua conta Google.</p>
+<h2>7. Exportação, importação e backup em pasta feitos por você</h2>
+<p>O RepForge exporta seus dados em JSON ou CSV, somente quando você pede. Você escolhe onde salvar. Depois disso, o arquivo está sob sua responsabilidade e pode ser lido por quem tiver acesso a ele; guarde-o em local seguro. Ao importar, o app adiciona os dados aos existentes e não apaga registros atuais.</p>
+<p><strong>Backup automático em pasta escolhida por você (novo recurso).</strong> Você escolhe a pasta pelo seletor de arquivos do Android, e o RepForge grava nela um arquivo JSON datado com seus dados. O app não criptografa esse arquivo: guarde a pasta em local seguro. O app não envia o arquivo a ninguém; se a pasta estiver sincronizada com um serviço de nuvem de terceiros, esse serviço trata o arquivo conforme as políticas dele.</p>
+<h2>8. Retenção e exclusão</h2>
+<p>Os dados ficam no seu aparelho até você apagá-los. Para apagar:</p>
+<ul>
+<li>use <strong>Configurações &gt; Sobre &gt; "Apagar todos os dados"</strong>; ou</li>
+<li>limpe os dados do app nas configurações do Android; ou</li>
+<li>desinstale o app.</li>
+</ul>
+<p>Backups no Google, arquivos exportados por você e arquivos gravados na pasta de backup que você escolheu não são apagados por essas ações e devem ser removidos por você (conta Google, local onde salvou o arquivo).</p>
+<h2>9. Transferência internacional</h2>
+<p>O desenvolvedor não transfere seus dados. A compra é processada pelo Google, que pode tratar dados em outros países; essa transferência internacional (LGPD, art. 33) ocorre sob as políticas e salvaguardas do Google. O mesmo vale para o backup da conta Google, se você o mantiver ativado.</p>
+<h2>10. Seus direitos (LGPD, art. 18)</h2>
+<p>Você pode solicitar: confirmação do tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento, revogação do consentimento e eliminação dos dados tratados com consentimento. Na prática:</p>
+<ul>
+<li><strong>Acesso e portabilidade:</strong> exporte seus dados em JSON dentro do app.</li>
+<li><strong>Correção:</strong> edite seus registros no app.</li>
+<li><strong>Eliminação:</strong> veja a seção 8.</li>
+<li><strong>Pedidos e dúvidas:</strong> escreva para <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>. Como o desenvolvedor não tem seus dados de treino, ele explicará como exercer o direito no app, no Android ou no Google. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</li>
+</ul>
+<h2>11. Crianças e adolescentes</h2>
+<p>O RepForge não é direcionado a menores de 13 anos, e a classificação no Google Play é para 13 anos ou mais. O desenvolvedor não coleta dados de ninguém, mas o uso por adolescentes deve ocorrer com ciência de um responsável.</p>
+<h2>12. Usuários na União Europeia (GDPR)</h2>
+<p>Para usuários no Espaço Econômico Europeu: o controlador é Rafael Tanimoto (<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>). O desenvolvedor não recebe seus dados de treino ou de saúde; eles ficam no seu aparelho (e no backup do Google, se ativado). Os dados de compra são tratados pelo Google (base: execução de contrato, GDPR art. 6(1)(b)). Você tem direito de acesso, retificação, apagamento, restrição, portabilidade e oposição, e de retirar o consentimento a qualquer momento, e pode apresentar reclamação à autoridade de proteção de dados do seu país.</p>
+<h2>13. Alterações nesta política</h2>
+<p>Podemos atualizar esta política. A data acima muda e a versão atual fica sempre em <a href="https://famel-svg.github.io/repforge-docs/privacy/">https://famel-svg.github.io/repforge-docs/privacy/</a>.</p>
+<h2>14. Contato</h2>
+<p>Rafael Tanimoto - <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></p><hr><div lang="en" id="en"><h1>RepForge Privacy Policy</h1>
+<p><strong>Last updated:</strong> 13 de dezembro de 2026</p>
+<h2>1. Who we are (controller)</h2>
+<p>RepForge (package <code>com.repforge.app</code>) is an Android strength-training log app developed by Rafael Tanimoto, an independent developer in Brazil. Rafael Tanimoto is the <strong>controller</strong> of personal data under Brazil's General Data Protection Law (LGPD, Law No. 13,709/2018). Contact and data protection officer channel (art. 41): <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>.</p>
+<h2>2. Plain-language summary</h2>
+<ul>
+<li>The developer <strong>does not receive</strong> your workouts, notes or body weight. The app has no server or proxy of its own and sends this data to no one.</li>
+<li>No account, no login.</li>
+<li>No ads, no analytics, no crash reporting and no third-party SDKs that collect data.</li>
+<li>Your data is kept in the device's private storage. <strong>However</strong>, if Android automatic backup is on, Google may copy the app's database (including body weight and notes) to your Google account backup and restore it on another device. You and Google control this, and you can turn it off in Android settings (see section 6).</li>
+<li>If you turn on automatic backup to a folder you choose (section 7), the app saves a file with your data in that folder. The app does not send this file to anyone; if the folder syncs to a third-party cloud service, that service handles the file under its own policies.</li>
+<li>The app's only network communication is with <strong>Google Play</strong>, for the optional <strong>RepForge Pro</strong> purchase and for the occasional rating prompt (section 5).</li>
+<li>You can erase everything via Settings &gt; About &gt; "Erase all data" (in the app: "Apagar todos os dados") or by uninstalling.</li>
+</ul>
+<h2>3. What data the app handles</h2>
+<p>RepForge stores what you enter yourself: training sheets, exercises (including custom ones), sets, reps, loads in kg, RPE, notes, <strong>body weight</strong> (if you log it), history, records and preferences (language, theme). This data is used only to make the app work and show your progress.</p>
+<p><strong>Sensitive data.</strong> Body weight may be considered sensitive personal data as health-related data (LGPD, art. 5, II). It is stored only on your device, under your control, and the developer does not receive it. Processing happens on your device, at your initiative, to log your own progress, with your consent when you enter it (art. 11, I). You may choose not to log it, delete it, or withdraw consent at any time.</p>
+<h2>4. RepForge Pro purchase (Google Play)</h2>
+<p>The lifetime "RepForge Pro" unlock (<code>repforge_pro_lifetime</code>) is a one-time purchase processed entirely by <strong>Google Play Billing</strong>, under Google's terms and privacy policy. The developer <strong>receives no payment data</strong> (card, address, etc.), only aggregated sales information through the Play Console. The app queries Google Play to check that the purchase exists and keeps only a "Pro active" flag on the device so it works offline.</p>
+<p><strong>Legal basis:</strong> performance of a contract (LGPD, art. 7, V), since processing is needed to deliver what you bought. Google is the processor of this data.</p>
+<h2>5. Notifications, widget and rating prompt</h2>
+<p>The app shows a notification during the rest timer and offers a home-screen widget. Both display data already on the device and send nothing out.</p>
+<p>Occasionally, the app may ask you to rate RepForge on Google Play, through the in-app review API (In-App Review) of Google Play. Google Play displays and records the rating; RepForge does not receive your rating, your text or any of your data with this prompt. You are not required to rate, and the app offers nothing in return.</p>
+<h2>6. Android automatic backup and device transfer</h2>
+<p>Android has its own backup feature (Google account backup and device-to-device transfer). RepForge allows this backup, so the app's database, including body weight and notes, <strong>may be copied to your Google account</strong> and restored when you set up another device. Google runs this process under your account and its own rules, and encrypts backups on supported devices. The developer does not receive or access this copy.</p>
+<p>You control this: turn off or manage backup in Android Settings &gt; Google &gt; Backup (the path varies by manufacturer). To delete existing backups, use your Google account.</p>
+<h2>7. Exports, imports and folder backups you perform</h2>
+<p>RepForge exports your data as JSON or CSV only when you ask. You choose where to save it. After that the file is your responsibility and can be read by anyone with access to it, so keep it safe. Importing adds data to what exists and does not erase current records.</p>
+<p><strong>Automatic backup to a folder you choose (new feature).</strong> You pick the folder with the Android file picker, and RepForge saves a dated JSON file with your data there. The app does not encrypt this file, so keep the folder in a safe place. The app does not send the file to anyone; if the folder syncs to a third-party cloud service, that service handles the file under its own policies.</p>
+<h2>8. Retention and deletion</h2>
+<p>Data stays on your device until you delete it. To delete:</p>
+<ul>
+<li>use <strong>Settings &gt; About &gt; "Erase all data"</strong>; or</li>
+<li>clear the app's data in Android settings; or</li>
+<li>uninstall the app.</li>
+</ul>
+<p>Google backups, files you exported and files saved to the backup folder you chose are not removed by these actions; you must remove them yourself (Google account, wherever you saved the file).</p>
+<h2>9. International transfer</h2>
+<p>The developer does not transfer your data. The purchase is processed by Google, which may process data in other countries; this international transfer (LGPD, art. 33) is covered by Google's policies and safeguards. The same applies to your Google account backup, if you keep it on.</p>
+<h2>10. Your rights (LGPD, art. 18)</h2>
+<p>You may request: confirmation of processing, access, correction, anonymization, blocking or deletion of unnecessary data, portability, information about sharing, withdrawal of consent, and deletion of data processed with consent. In practice:</p>
+<ul>
+<li><strong>Access and portability:</strong> export your data as JSON inside the app.</li>
+<li><strong>Correction:</strong> edit your records in the app.</li>
+<li><strong>Deletion:</strong> see section 8.</li>
+<li><strong>Requests and questions:</strong> write to <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>. Since the developer does not hold your workout data, he or she will explain how to exercise the right in the app, Android or Google. You may also complain to Brazil's data protection authority (ANPD).</li>
+</ul>
+<h2>11. Children</h2>
+<p>RepForge is not directed at children under 13, and its Google Play rating targets ages 13 and up. The developer collects no one's data, but use by teenagers should be with a guardian's awareness.</p>
+<h2>12. Users in the European Union (GDPR)</h2>
+<p>For users in the European Economic Area: the controller is Rafael Tanimoto (<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>). The developer does not receive your workout or health data; it stays on your device (and in your Google backup, if enabled). Purchase data is processed by Google (basis: performance of a contract, GDPR art. 6(1)(b)). You have the rights of access, rectification, erasure, restriction, portability and objection, and to withdraw consent at any time, and you may lodge a complaint with the data protection supervisory authority in your country.</p>
+<h2>13. Changes to this policy</h2>
+<p>We may update this policy. The date above will change and the current version is always at <a href="https://famel-svg.github.io/repforge-docs/privacy/">https://famel-svg.github.io/repforge-docs/privacy/</a>.</p>
+<h2>14. Contact</h2>
+<p>Rafael Tanimoto - <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#114;&#101;&#112;&#102;&#111;&#114;&#103;&#101;&#98;&#114;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></p></div></main><footer><div class="in"><img src="../img/repforge-icone.svg" width="34" height="34" alt=""><span>RepForge, por Rafael Tanimoto</span><a href="../privacy/">Privacidade</a><a href="../terms/">Termos</a><a href="https://www.linkedin.com/in/rafaeltanimoto/">LinkedIn</a></div></footer></body></html>
