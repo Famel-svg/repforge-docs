@@ -3,7 +3,7 @@
 @font-face{font-family:Inter;src:url(fonts/inter_400.woff);font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter_600.woff);font-weight:600;font-display:swap}
 @font-face{font-family:Mono;src:url(fonts/jetbrainsmono_700.woff);font-weight:700;font-display:swap}
-:root{color-scheme:dark;--night:#0C1311;--cream:#F2EEE4;--green:#21D478;--clay:#D6652F;--soft:#A9B5AE}
+:root{color-scheme:dark;--z:1;--hd:68px;--night:#0C1311;--cream:#F2EEE4;--green:#21D478;--clay:#D6652F;--soft:#A9B5AE}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--night);color:var(--cream);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -28,13 +28,13 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;paddin
 
 /* header and scroll story */
 header{position:sticky;top:0;z-index:20;background:#0c1311d9;backdrop-filter:blur(14px);padding:0 max(5vw,20px)}
-header>div{display:flex;align-items:center;gap:10px;height:68px;max-width:1180px;margin:auto}
+header>div{display:flex;align-items:center;gap:10px;height:var(--hd);max-width:1180px;margin:auto}
 header img{width:38px}
 header b{font:800 22px Archivo;letter-spacing:-.02em;flex:1}
 header nav{display:flex;gap:26px}
 header nav a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}
 header nav a:hover{color:var(--green)}
-.stage{position:relative;margin-top:-68px}
+.stage{position:relative;margin-top:calc(var(--hd)*var(--z)*-1)}
 .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(60% 70% at 72% 55%,#1d4a34 0,#12271d 45%,var(--night) 100%)}
 .pin canvas{width:100%;height:100%;display:block;opacity:0;transition:opacity .4s}
 .gl .pin canvas{opacity:1}
@@ -43,7 +43,7 @@ header nav a:hover{color:var(--green)}
 .step{min-height:125vh;min-height:125svh}
 .hero .in,.step .in{width:100%}
 .hero .txt{max-width:min(570px,42vw)}
-.step .txt{max-width:460px}
+.step .txt{max-width:min(460px,40vw)}
 .step:nth-of-type(even) .txt{margin-left:auto}
 h1{font-size:clamp(42px,6.2vw,84px)}
 .step h2{font-size:clamp(34px,4.6vw,60px)}
@@ -211,7 +211,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .gal-head{padding-inline:max(5vw,20px)}
 .gal-head .in{display:flex;flex-wrap:wrap;gap:20px;align-items:end}
 .gal-head h2{flex:1 1 300px}
-.gal{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:44px max(5vw,20px,calc((100vw - 1180px)/2)) 30px;scroll-padding-inline:max(5vw,20px,calc((100vw - 1180px)/2));scrollbar-color:#ffffff40 transparent}
+.gal{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:44px max(5vw,20px,calc((100vw/var(--z) - 1180px)/2)) 30px;scroll-padding-inline:max(5vw,20px,calc((100vw/var(--z) - 1180px)/2));scrollbar-color:#ffffff40 transparent}
 .gal figure{margin:0;flex:0 0 min(238px,64vw);scroll-snap-align:start}
 .gal img{border-radius:26px;border:5px solid #050706;box-shadow:0 0 0 2px #7d8581,0 34px 44px -26px #000}
 .gal figcaption{margin-top:14px;font-size:15px;color:var(--soft)}
@@ -226,7 +226,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .plans li{padding-left:28px;position:relative}
 .plans li::before{content:"✓";position:absolute;left:0;font-weight:600}
 .end{position:relative;text-align:center;padding:40px max(5vw,20px) clamp(72px,9vw,120px);background:radial-gradient(50% 34% at 50% 36%,#1d4a34 0,var(--night) 100%)}
-.end canvas{width:100%;height:clamp(320px,46vw,520px);display:block}
+.end canvas{width:100%;height:clamp(200px,min(46vw,62vh),520px);display:block}
 .end h2{max-width:15em;margin:auto}
 .end .lead{margin:18px auto 28px}
 .mail{margin-top:26px;color:var(--soft)}
@@ -253,21 +253,71 @@ footer img{width:34px;border-radius:9px}
 .doc li{margin-bottom:8px}
 .doc code{overflow-wrap:anywhere}
 .doc hr{border:0;border-top:1px solid #ffffff24;margin:56px 0}
-@media(max-width:900px){
- .try,.split,.plans{grid-template-columns:minmax(0,1fr)}
- .flip>:first-child{order:2}
-}
-@media(max-width:900px),(max-aspect-ratio:95/100){
+/* upright screens: the 3D phone above, the text in a panel below */
+@media(max-aspect-ratio:95/100){
  .pin{background:radial-gradient(90% 45% at 50% 55%,#1d4a34 0,#12271d 50%,var(--night) 100%)}
  .hero .in,.step .in{margin:0 auto}
  .hero .txt{max-width:570px}
- .hero{align-items:flex-start;padding-top:96px}
+ .hero{align-items:flex-start;padding-top:calc(var(--hd) + 24px)}
  .step{align-items:flex-end;padding-bottom:20px;min-height:100vh;min-height:100svh}
- .step .txt,.step:nth-of-type(even) .txt{max-width:560px;margin:auto;background:#131c19f2;border-radius:26px;padding:24px 22px}
+ .step .txt,.step:nth-of-type(even) .txt{max-width:600px;margin:auto;background:#131c19;border-radius:26px;padding:24px 22px;box-shadow:0 -20px 50px -20px #000a}
  .step .lead{margin-top:10px}
  .marks{margin-top:16px;font-size:15px;gap:6px}
- .step h2{font-size:30px}
+ .step h2{font-size:clamp(26px,4.4vw,38px)}
 }
+@media(max-aspect-ratio:95/100) and (max-height:700px){
+ h1{font-size:36px}
+ .hero{padding-top:calc(var(--hd) + 8px)}
+ .hero .lead,.step .lead{font-size:16px;margin-top:10px}
+ .hero .cta{margin-top:18px}
+ .step .txt{padding:18px 20px}
+ .step .marks{display:none}
+}
+/* a phone on its side */
+@media(min-aspect-ratio:95/100) and (max-height:520px){
+ :root{--hd:52px}
+ h1{font-size:clamp(28px,4.7vw,40px)}
+ .step h2{font-size:clamp(24px,3.6vw,32px)}
+ .hero,.step{padding-top:calc(var(--hd) + 8px);padding-bottom:12px}
+ .hero .txt{max-width:45vw}
+ .hero .lead,.step .lead{font-size:15px;line-height:1.45;margin-top:10px}
+ .cta{margin-top:16px;gap:8px 18px}
+ .marks{margin-top:12px;gap:4px;font-size:14px}
+ .btn{min-height:46px}
+ .soon{font-size:14px}
+ .gal figure{flex-basis:170px}
+}
+/* low laptops: the whole demo phone fits under the header */
+@media(min-width:821px) and (min-height:521px) and (max-height:880px){.phone{zoom:.87}}
+@media(min-width:821px) and (min-height:521px) and (max-height:760px){.phone{zoom:.76}}
+/* large monitors: everything grows together */
+@media(min-width:1800px) and (min-height:900px){:root{--z:1.2}}
+@media(min-width:2300px) and (min-height:1200px){:root{--z:1.5}}
+@media(min-width:3600px) and (min-height:1900px){:root{--z:2.2}}
+header>div,.hero .txt,.step .txt,.band,.end,footer{zoom:var(--z)}
+.stage .in{max-width:calc(1180px*var(--z))}
+@media(min-width:1800px) and (min-height:900px){
+ .hero .txt{max-width:560px}
+ .step .txt{max-width:440px}
+ h1{font-size:80px}
+ .step h2{font-size:58px}
+ h2{font-size:50px}
+ .band{padding-block:104px}
+}
+@media(max-width:820px){
+ .try{grid-template-columns:minmax(0,1fr);gap:24px}
+ .try .txt{display:contents}
+ .try .lead{margin-top:-12px}
+ .turn{order:1}
+ .hint{order:2;margin:8px 0 0;padding:0;border:0}
+ .look{order:3;margin:0}
+ #again{order:4;justify-self:start}
+}
+@media(max-width:700px){
+ .split,.plans{grid-template-columns:minmax(0,1fr)}
+ .flip>:first-child{order:2}
+}
+@media(max-width:350px){.phone{zoom:.86}}
 @media(max-width:700px){header nav{gap:18px}header nav a:not(:nth-child(2)){display:none}}
 @media(max-width:420px){
  .phone{height:740px}
