@@ -22,7 +22,7 @@ Caderno de treino nativo para Android: fichas, plano semanal, registro de série
   </tr>
   <tr>
     <td align="center"><img src="screenshots/pt-BR/05-evolucao.png" width="220"><br>Evolução: dias treinados, atividade de 52 semanas e peso</td>
-    <td align="center"><img src="screenshots/pt-BR/06-mapa-muscular.png" width="220"><br>Equilíbrio muscular: séries por músculo, meta e 3 semanas anteriores</td>
+    <td align="center"><img src="screenshots/pt-BR/06-mapa-muscular.png" width="220"><br>Equilíbrio muscular: séries por músculo e meta (3 semanas anteriores: Pro)</td>
     <td align="center"><img src="screenshots/pt-BR/07-recuperacao.png" width="220"><br>Recuperação: quando cada músculo foi treinado</td>
     <td align="center"><img src="screenshots/pt-BR/08-biblioteca.png" width="220"><br>Biblioteca: 264 exercícios com busca e filtros</td>
   </tr>
@@ -48,17 +48,17 @@ Caderno de treino nativo para Android: fichas, plano semanal, registro de série
 **Plano semanal ou em rotação**
 - Ficha por dia da semana, reagendamento pontual e cartão "Treino de hoje".
 - Modo rotação (A, B, C), com ordem ajustável.
-- Fichas criáveis e duplicáveis; modelos Full body, ABC e Upper/Lower.
+- Fichas criáveis e duplicáveis; modelos Full body, ABC e Upper/Lower. Até 5 no plano grátis, ilimitadas no Pro.
 - Regras de progressão por ficha: nenhuma, linear, dupla, por tempo e deload.
 
 **Evolução**
 - Sequência semanal, mapa de atividade de 52 semanas, volume dos últimos 7 dias.
 - Séries por músculo com mapa corporal (frente/costas) e modo recuperação, 1RM por exercício e histórico de treinos.
 - Peso corporal com gráfico (dados só no aparelho).
-- Faixa semanal de séries por músculo, com as três semanas anteriores.
+- Faixa semanal de séries por músculo. A comparação com as três semanas anteriores é do Pro.
 
 **Compartilhar**
-- Resumo do dia, do mês ou do ano como imagem, em formato Stories, Feed ou Figurinha.
+- Resumo do dia, do mês ou do ano como imagem, em formato Stories, Feed ou Figurinha. Cartões Claro e Forja e imagem sem a marca são do Pro.
 - Ficha por QR code ou link: ela vai dentro do próprio link, sem servidor. Também sai como texto.
 
 **Biblioteca**
@@ -75,8 +75,8 @@ Caderno de treino nativo para Android: fichas, plano semanal, registro de série
 - Lembrete nos dias com treino planejado, no horário escolhido (vem desligado), e aviso na tela inicial após 7 dias sem treinar.
 
 **RepForge Pro**
-- Compra única vitalícia via Google Play Billing. Nada do que é gratuito passa a ser pago.
-- Pro: 1RM em 90 dias e todo o histórico, comparação de volume por músculo, mapa corporal mensal/total, sugestões de progressão de carga e calculadora de anilhas.
+- Compra única vitalícia via Google Play Billing. O plano grátis tem até 5 fichas.
+- Pro: fichas ilimitadas, 1RM em 90 dias e todo o histórico, séries por músculo comparadas com as 3 semanas anteriores, mapa corporal mensal/total, sugestões de progressão, dica de carga pelo RPE, calculadora de anilhas, cartões Claro e Forja e imagem sem a marca.
 
 Também: tema sistema/claro/escuro, 8 cores de destaque, três animações de abertura sorteadas, inglês e pt-BR com idioma por app, onboarding.
 
@@ -127,12 +127,12 @@ RepForge is a native Android strength-training logbook: workout sheets, a weekly
 **Features**
 - Guided workouts: one-tap set logging, rest timer with notification, supersets, undo, PRs, warm-up/drop/failure sets, RPE, summary on finish.
 - Weekly plan or A/B/C rotation: per-day routines, one-off rescheduling, templates (Full body, ABC, Upper/Lower) and progression rules (linear, double, time-based, deload).
-- Progress: streak, 52-week activity map, weekly volume, sets per muscle with front/back body map, a recovery view, 1RM per exercise, body weight chart, workout history, weekly set range per muscle with the previous three weeks, and a notice after 5 workouts without a record.
+- Progress: streak, 52-week activity map, weekly volume, sets per muscle with front/back body map, a recovery view, 1RM per exercise, body weight chart, workout history, weekly set range per muscle (comparison with the previous three weeks is Pro), and a notice after 5 workouts without a record.
 - Library: offline catalog of 264 original exercises (pt-BR, with English names when the app language is English), search and filters, custom exercises.
 - Backup: JSON export/import, automatic backup to a folder you choose, and CSV import from Strong, Hevy and FitNotes.
-- Sharing: day, month or year summary as an image (Stories, Feed or Sticker), and routines by QR code or link with no server involved.
+- Sharing: day, month or year summary as an image (Stories, Feed or Sticker; Light and Forge cards are Pro), and routines by QR code or link with no server involved.
 - Home screen widget (Glance), Quick Settings tiles, optional training-day reminder, and a rest notification that logs the next set.
-- RepForge Pro: one-time lifetime purchase through Google Play Billing; free features stay free.
+- RepForge Pro: one-time lifetime purchase through Google Play Billing. The free plan holds up to 5 routines. Pro adds unlimited routines, 1RM over 90 days and all time, sets per muscle vs the previous 3 weeks, body map by month and all time, progression suggestions, an RPE load hint, the plate calculator, and Light and Forge cards without the RepForge name.
 - English and Brazilian Portuguese, per-app language.
 
 **Architecture:** data / domain / presentation layers; Room v5 with migrations 1 to 5 and exported schemas (instrumented `MigrationTest`); DataStore; Navigation Compose; offline-first, with Play Billing as the only network use. 
